@@ -50,3 +50,6 @@ https://footarchives.website:5443/LiveApp/streams/beinsport_1_20261220_1725_FULL
 
 #EXTINF:-1 type="movie" media="true" group-title="الدوري الاسباني" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/deportivo-la-coruna-vs-real-madrid-la-liga-2026-2027.png",ديبورتيفو لاكورونيا × ريال مدريد 
 https://footarchives.website:5443/LiveApp/streams/beinsport_1_20261220_2055_FULL.mp4
+
+#EXTINF:-1 type="movie" media="true" group-title="الدوري الاسباني" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/barcelona-vs-real-sociedad-la-liga-2026-2027.png",برشلونة × ريال سوسيداد 
+https://footarchives.website:5443/LiveApp/streams/beinsport_1_20261219_1955_FULL.mp4

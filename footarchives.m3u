@@ -30,3 +30,23 @@ https://footarchives.website:5443/LiveApp/streams/B7Kdl9KN40nnd6os36897329044475
 
 #EXTINF:-1 type="movie" media="true" group-title="الدوري الانجليزي" tvg-logo="https://alahdonline.net/wp-content/uploads/2026/10/predicted-lineup-manchester-city-psg-champions-league.jpg",توتنهام ×ليفربول 
 https://footarchives.website:5443/LiveApp/streams/45M1VPiqo5Qe0crV871142019440138-2026-10-14_21-10-36.315.mp4
+# ===== الدوري الايطالي =====
+
+#EXTINF:-1 type="movie" media="true" group-title="الدوري الايطالي" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/milan-vs-como-serie-a-2026-2027.png",ميلان × كومو 
+https://footarchives.website:5443/LiveApp/streams/starzplay_20261219_1655_FULL.mp4
+
+#EXTINF:-1 type="movie" media="true" group-title="الدوري الايطالي" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/roma-vs-juventus-serie-a-2026-2027.png",روما × يوفنتوس 
+https://footarchives.website:5443/LiveApp/streams/starzplay_20261219_1940_FULL.mp4
+
+#EXTINF:-1 type="movie" media="true" group-title="الدوري الايطالي" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/atalanta-vs-napoli-serie-a-2026-2027.png",اتالانتا × نابولي 
+https://footarchives.website:5443/LiveApp/streams/starzplay_20261220_2040_FULL.mp4
+
+# ===== الدوري الانجليزي =====
+
+#EXTINF:-1 type="movie" media="true" group-title="الدوري الانجليزي" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/arsenal-vs-manchester-united-premier-league-2026-2027.png",ارسنال × مانشستر يونايتد 
+https://footarchives.website:5443/LiveApp/streams/beinsport_1_20261220_1725_FULL.mp4
+
+# ===== الدوري الاسباني =====
+
+#EXTINF:-1 type="movie" media="true" group-title="الدوري الاسباني" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/deportivo-la-coruna-vs-real-madrid-la-liga-2026-2027.png",ديبورتيفو لاكورونيا × ريال مدريد 
+https://footarchives.website:5443/LiveApp/streams/beinsport_1_20261220_2055_FULL.mp4

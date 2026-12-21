@@ -2,76 +2,24 @@
 
 # ===== الدوري الانجليزي / الجولة 16 =====
 
-#EXTINF:7819 type="movie" media="true" group-title="الدوري الانجليزي / الجولة 16" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/brighton-vs-ipswich-premier-league-2026-2027.png",برايتون × ايبسويتش
+#EXTINF:7819 type="movie" media="true" group-title="الدوري الانجليزي / الجولة 16" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/brighton-vs-ipswich-town-premier-league-2026-2027.png",برايتون × إيبسويتش تاون
 https://footarchives.website/LiveApp/streams/192328440220239066153115.mp4
-
-#EXTINF:5400 type="movie" media="true" group-title="الدوري الانجليزي / الجولة 16" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/arsenal-vs-man-city-premier-league-2026-2027.png",مانشستر سيتي × ارسنال
-https://footarchives.website/LiveApp/streams/beinsport_1_20261220_1725_FULL.mp4
 
 # ===== الدوري الاسباني / الجولة 17 =====
 
 #EXTINF:5870 type="movie" media="true" group-title="الدوري الاسباني / الجولة 17" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/barcelona-vs-real-sociedad-la-liga-2026-2027.png",برشلونة × ريال سوسيداد
 https://s3.g.megas4.com/jmmeqqk52xn3nr7wjgwdas4iwiuexqxmcitg3/match/برشلونة_و_ريال_سوسيداد_202/برشلونة_و_ريال_سوسيداد_202_1080p_Original.mp4
 
-#EXTINF:7799 type="movie" media="true" group-title="الدوري الاسباني / الجولة 17" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/real-madrid-vs-atletico-madrid-la-liga-2026-2027.png",اتلتيكو مدريد × ريال مدريد
-https://footarchives.website/LiveApp/streams/YLktNQoe1OOI3gNT121990147563691-2026-12-20_16-10-04.975
-
-#EXTINF:5400 type="movie" media="true" group-title="الدوري الاسباني / الجولة 17" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/villarreal-vs-barcelona-la-liga-2026-2027.png",برشلونة × فياريال
-https://footarchives.website/LiveApp/streams/beinsport_1_20261220_2055_FULL.mp4
-
 # ===== الدوري الايطالي / الجولة 16 =====
-
-#EXTINF:5400 type="movie" media="true" group-title="الدوري الايطالي / الجولة 16" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/lazio-vs-como-serie-a-2026-2027.png",كومو × لاتسيو
-https://footarchives.website/LiveApp/streams/starzplay_20261219_1655_FULL.mp4
-
-#EXTINF:5400 type="movie" media="true" group-title="الدوري الايطالي / الجولة 16" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/juventus-vs-roma-serie-a-2026-2027.png",روما × يوفنتوس
-https://footarchives.website/LiveApp/streams/starzplay_20261219_1940_FULL.mp4
 
 #EXTINF:7339 type="movie" media="true" group-title="الدوري الايطالي / الجولة 16" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/fiorentina-vs-bologna-serie-a-2026-2027.png",فيورنتينا × بولونيا
 https://footarchives.website/LiveApp/streams/starzplay_20261220_1225_FULL.mp4
 
-#EXTINF:5400 type="movie" media="true" group-title="الدوري الايطالي / الجولة 16" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/napoli-vs-milan-serie-a-2026-2027.png",ميلان × نابولي
-https://footarchives.website/LiveApp/streams/starzplay_20261220_2040_FULL.mp4
+#EXTINF:5171 type="movie" media="true" group-title="الدوري الايطالي / الجولة 16" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/roma-vs-juventus-serie-a-2026-2027.png",روما × يوفنتوس
+https://s3.g.megas4.com/jmmeqqk52xn3nr7wjgwdas4iwiuexqxmcitg3/match/روما_و_يوفنتوس_202/روما_و_يوفنتوس_202_1080p_Original.mp4
 
-# ===== كاس السوبر السعودي / نصف النهائي =====
-
-#EXTINF:957 type="movie" media="true" group-title="كاس السوبر السعودي / نصف النهائي" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/al-nassr-vs-al-ittihad-saudi-super-cup-2025-2026.png",الاتحاد × النصر - الشوط الاول
-https://footarchives.website/LiveApp/streams/EC7M5pxlKtXN7bjZ821814590663870-2026-12-20_17-00-21.026
-
-#EXTINF:2985 type="movie" media="true" group-title="الدوري الانجليزي / الجولة 16" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/arsenal-vs-man-city-premier-league-2026-2027.png",مانشستر سيتي × ارسنال - الشوط الاول
-https://s3.g.megas4.com/jmmeqqk52xn3nr7wjgwdas4iwiuexqxmcitg3/match/%D8%A7%D9%84%D8%B4%D9%88%D8%B7_%D8%A7%D9%84%D8%A7%D9%88%D9%84-%D8%A7%D8%B1%D8%B3%D9%86%D8%A7%D9%84_%D8%B6%D8%AF_%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1_%D8%B3%D9%8A%D8%AA%D9%8A.mp4
-
-#EXTINF:2987 type="movie" media="true" group-title="الدوري الانجليزي / الجولة 16" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/arsenal-vs-man-city-premier-league-2026-2027.png",مانشستر سيتي × ارسنال - الشوط الثاني
-https://s3.g.megas4.com/jmmeqqk52xn3nr7wjgwdas4iwiuexqxmcitg3/match/%D8%A7%D9%84%D8%B4%D9%88%D8%B7_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D8%B1%D8%B3%D9%86%D8%A7%D9%84_%D8%B6%D8%AF_%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1_%D8%B3%D9%8A%D8%AA%D9%8A.mp4
-
-# ===== الدوري الاسباني / الجولة 17 =====
-
-#EXTINF:2785 type="movie" media="true" group-title="الدوري الاسباني / الجولة 17" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/villarreal-vs-barcelona-la-liga-2026-2027.png",برشلونة × فياريال - الشوط الاول
-https://s3.g.megas4.com/jmmeqqk52xn3nr7wjgwdas4iwiuexqxmcitg3/match/%D8%A7%D9%84%D8%B4%D9%88%D8%B7_%D8%A7%D9%84%D8%A7%D9%88%D9%84-%D9%81%D9%8A%D8%A7%D8%B1%D9%8A%D8%A7%D9%84_%D8%B6%D8%AF_%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9.mp4
-
-#EXTINF:2920 type="movie" media="true" group-title="الدوري الاسباني / الجولة 17" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/villarreal-vs-barcelona-la-liga-2026-2027.png",برشلونة × فياريال - الشوط الثاني
-https://s3.g.megas4.com/jmmeqqk52xn3nr7wjgwdas4iwiuexqxmcitg3/match/%D8%A7%D9%84%D8%B4%D9%88%D8%B7_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%81%D9%8A%D8%A7%D8%B1%D9%8A%D8%A7%D9%84_%D8%B6%D8%AF_%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9.mp4
-
-# ===== الدوري الايطالي / الجولة 16 =====
-
-#EXTINF:3050 type="movie" media="true" group-title="الدوري الايطالي / الجولة 16" tvg-logo="https://s3.g.megas4.com/jmmeqqk52xn3nr7wjgwdas4iwiuexqxmcitg3/match/%D9%84%D9%8A%D8%AA%D8%B4%D9%8A_%D8%B6%D8%AF_%D9%85%D9%8A%D9%84%D8%A7%D9%86.png",ميلان × ليتشي - الشوط الاول
-https://s3.g.megas4.com/jmmeqqk52xn3nr7wjgwdas4iwiuexqxmcitg3/match/%D9%84%D9%8A%D8%AA%D8%B4%D9%8A_%D8%B6%D8%AF_%D9%85%D9%8A%D9%84%D8%A7%D9%86-%D8%A7%D9%84%D8%B4%D9%88%D8%B7_%D8%A7%D9%84%D8%A7%D9%88%D9%84.mp4
-
-#EXTINF:2990 type="movie" media="true" group-title="الدوري الايطالي / الجولة 16" tvg-logo="https://s3.g.megas4.com/jmmeqqk52xn3nr7wjgwdas4iwiuexqxmcitg3/match/%D9%84%D9%8A%D8%AA%D8%B4%D9%8A_%D8%B6%D8%AF_%D9%85%D9%8A%D9%84%D8%A7%D9%86.png",ميلان × ليتشي - الشوط الثاني
-https://s3.g.megas4.com/jmmeqqk52xn3nr7wjgwdas4iwiuexqxmcitg3/match/%D9%84%D9%8A%D8%AA%D8%B4%D9%8A_%D8%B6%D8%AF_%D9%85%D9%8A%D9%84%D8%A7%D9%86-%D8%A7%D9%84%D8%B4%D9%88%D8%B7_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.mp4
-
-# ===== الدوري الالماني / الجولة 14 =====
-
-#EXTINF:2961 type="movie" media="true" group-title="الدوري الالماني / الجولة 14" tvg-logo="https://s3.g.megas4.com/jmmeqqk52xn3nr7wjgwdas4iwiuexqxmcitg3/match/%D8%A8%D8%A7%D9%8A%D8%B1%D9%86_%D9%85%D9%8A%D9%88%D9%86%D8%AE_%D8%B6%D8%AF_%D9%84%D8%A7%D9%8A%D8%A8%D8%B2%D9%8A%D8%BA.png",لايبزيغ × بايرن ميونخ - الشوط الاول
-https://s3.g.megas4.com/jmmeqqk52xn3nr7wjgwdas4iwiuexqxmcitg3/match/%D8%A8%D8%A7%D9%8A%D8%B1%D9%86_%D9%85%D9%8A%D9%88%D9%86%D8%AE_%D8%B6%D8%AF_%D9%84%D8%A7%D9%8A%D8%A8%D8%B2%D9%8A%D8%BA-%D8%A7%D9%84%D8%B4%D9%88%D8%B7_%D8%A7%D9%84%D8%A7%D9%88%D9%84.mp4
-
-#EXTINF:2906 type="movie" media="true" group-title="الدوري الالماني / الجولة 14" tvg-logo="https://s3.g.megas4.com/jmmeqqk52xn3nr7wjgwdas4iwiuexqxmcitg3/match/%D8%A8%D8%A7%D9%8A%D8%B1%D9%86_%D9%85%D9%8A%D9%88%D9%86%D8%AE_%D8%B6%D8%AF_%D9%84%D8%A7%D9%8A%D8%A8%D8%B2%D9%8A%D8%BA.png",لايبزيغ × بايرن ميونخ - الشوط الثاني
-https://s3.g.megas4.com/jmmeqqk52xn3nr7wjgwdas4iwiuexqxmcitg3/match/%D8%A8%D8%A7%D9%8A%D8%B1%D9%86_%D9%85%D9%8A%D9%88%D9%86%D8%AE_%D8%B6%D8%AF_%D9%84%D8%A7%D9%8A%D8%A8%D8%B2%D9%8A%D8%BA-%D8%A7%D9%84%D8%B4%D9%88%D8%B7_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.mp4
-
-# ===== الدوري الايطالي / الجولة 16 =====
-
-#EXTINF:2877 type="movie" media="true" group-title="الدوري الايطالي / الجولة 16" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/atalanta-vs-napoli-serie-a-2026-2027.png",اتالانتا × نابولي - الشوط الأول 1080p
+#EXTINF:2877 type="movie" media="true" group-title="الدوري الايطالي / الجولة 16" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/atalanta-vs-napoli-serie-a-2026-2027.png",أتالانتا × نابولي - الشوط الأول
 https://s3.g.megas4.com/jmmeqqk52xn3nr7wjgwdas4iwiuexqxmcitg3/match/%D8%A7%D8%AA%D9%84%D8%A7%D9%86%D8%AA%D8%A7%20%D9%88%20%D9%86%D8%A7%D8%A8%D9%88%D9%84%D9%8A%202026/%D8%A7%D9%84%D8%B4%D9%88%D8%B7%20%D8%A7%D9%84%D8%A3%D9%88%D9%84.mp4
 
-#EXTINF:2987 type="movie" media="true" group-title="الدوري الايطالي / الجولة 16" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/atalanta-vs-napoli-serie-a-2026-2027.png",اتالانتا × نابولي - الشوط الثاني 1080p
+#EXTINF:2987 type="movie" media="true" group-title="الدوري الايطالي / الجولة 16" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/atalanta-vs-napoli-serie-a-2026-2027.png",أتالانتا × نابولي - الشوط الثاني
 https://s3.g.megas4.com/jmmeqqk52xn3nr7wjgwdas4iwiuexqxmcitg3/match/%D8%A7%D8%AA%D9%84%D8%A7%D9%86%D8%AA%D8%A7%20%D9%88%20%D9%86%D8%A7%D8%A8%D9%88%D9%84%D9%8A%202026/%D8%A7%D9%84%D8%B4%D9%88%D8%B7%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.mp4

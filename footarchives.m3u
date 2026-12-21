@@ -2,17 +2,11 @@
 
 # ===== الدوري الانجليزي / الجولة 16 =====
 
-#EXTINF:-1 type="movie" media="true" group-title="الدوري الانجليزي / الجولة 16" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/brighton-vs-ipswich-premier-league-2026-2027.png",برايتون × ايبسويتش
+#EXTINF:7819 type="movie" media="true" group-title="الدوري الانجليزي / الجولة 16" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/brighton-vs-ipswich-premier-league-2026-2027.png",برايتون × ايبسويتش
 https://footarchives.website/LiveApp/streams/192328440220239066153115.mp4
 
 #EXTINF:5400 type="movie" media="true" group-title="الدوري الانجليزي / الجولة 16" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/arsenal-vs-man-city-premier-league-2026-2027.png",مانشستر سيتي × ارسنال
 https://footarchives.website/LiveApp/streams/beinsport_1_20261220_1725_FULL.mp4
-
-#EXTINF:5400 type="movie" media="true" group-title="الدوري الانجليزي / الجولة 16" tvg-logo="https://archive.org/download/bein-3.1_202603/bein_3.1.png",ارسنال × مانشستر سيتي - الشوط الاول
-https://footarchives.website/LiveApp/streams/B7Kdl9KN40nnd6os368973290444750-2026-10-14_20-57-30.240
-
-#EXTINF:5400 type="movie" media="true" group-title="الدوري الانجليزي / الجولة 16" tvg-logo="https://archive.org/download/bein-3.1_202603/bein_3.1.png",ارسنال × مانشستر سيتي - الشوط الثاني
-https://footarchives.website/LiveApp/streams/45M1VPiqo5Qe0crV871142019440138-2026-10-14_21-10-36.315
 
 # ===== الدوري الاسباني / الجولة 17 =====
 
@@ -33,7 +27,7 @@ https://footarchives.website/LiveApp/streams/starzplay_20261219_1655_FULL.mp4
 #EXTINF:5400 type="movie" media="true" group-title="الدوري الايطالي / الجولة 16" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/juventus-vs-roma-serie-a-2026-2027.png",روما × يوفنتوس
 https://footarchives.website/LiveApp/streams/starzplay_20261219_1940_FULL.mp4
 
-#EXTINF:7339 type="movie" media="true" group-title="الدوري الايطالي / الجولة 16" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/inter-vs-bologna-serie-a-2026-2027.png",بولونيا × انتر
+#EXTINF:7339 type="movie" media="true" group-title="الدوري الايطالي / الجولة 16" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/fiorentina-vs-bologna-serie-a-2026-2027.png",فيورنتينا × بولونيا
 https://footarchives.website/LiveApp/streams/starzplay_20261220_1225_FULL.mp4
 
 #EXTINF:5400 type="movie" media="true" group-title="الدوري الايطالي / الجولة 16" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/napoli-vs-milan-serie-a-2026-2027.png",ميلان × نابولي

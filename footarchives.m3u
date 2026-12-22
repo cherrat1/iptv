@@ -44,4 +44,12 @@ https://s3.g.megas4.com/jmmeqqk52xn3nr7wjgwdas4iwiuexqxmcitg3/match/%D8%AA%D8%B4
 
 # ===== الدوري السعودي / الجولة 9 =====
 #EXTINF:6616 type="movie" media="true" group-title="الدوري السعودي / الجولة 9" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/al-ittihad-vs-al-shabab-saudi-pro-league-2026-2027.png",الاتحاد × الشباب
-https://vod-cdn.prod.servers8.com/outputs/01a29b1a-fa74-75bf-8502-757085fc24bf/01a29b1a-fa85-72f6-8a2f-b9692c97bc1c/cmaf/master/__1080p_h264_sdr_50fps/video.m3u8
+https://vod-cdn.prod.servers8.com/outputs/01a29b1a-fa74-75bf-8502-757085fc24bf/01a29b1a-fa85-72f6-8a2f-b9692c97bc1c/cmaf/master.m3u8
+#EXTINF:6257 type="movie" media="true" group-title="الدوري السعودي / الجولة 9",الرياض x الهلال
+https://vod-cdn.prod.servers8.com/outputs/01a29aa9-f177-74b8-ab59-32b9e5b939ac/01a29aa9-f18e-74b3-9192-44171f4b7cd8/cmaf/master.m3u8
+
+# ===== كأس السوبر السعودي / نصف النهائي =====
+#EXTINF:6415 type="movie" media="true" group-title="كأس السوبر السعودي / نصف النهائي" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/al-nassr-vs-al-kholood-saudi-super-cup-2026.png",النصر x الخلود
+https://vod-cdn.prod.servers8.com/outputs/01a29597-7bbb-779d-af6d-36c4a155eff0/01a29597-7bce-70ce-9243-271ce44c5a7a/cmaf/master.m3u8
+#EXTINF:6428 type="movie" media="true" group-title="كأس السوبر السعودي / نصف النهائي",القادسية x الأهلي
+https://vod-cdn.prod.servers8.com/outputs/01a290a6-f148-71af-b756-969767639c1e/01a290a6-f156-71d9-b92e-9e4b7754c5bb/cmaf/master.m3u8

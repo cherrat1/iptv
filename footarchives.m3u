@@ -37,3 +37,11 @@ https://s3.g.megas4.com/jmmeqqk52xn3nr7wjgwdas4iwiuexqxmcitg3/match/الشوط_�
 
 #EXTINF:2987 type="movie" media="true" group-title="الدوري الانجليزي / الجولة 16" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/arsenal-vs-manchester-united-premier-league-2026-2027.png",ارسنال × مانشستر يونايتد - الشوط الثاني
 https://s3.g.megas4.com/jmmeqqk52xn3nr7wjgwdas4iwiuexqxmcitg3/match/الشوط_الثاني_1/الشوط%20الثاني.mp4
+
+# ===== الدوري الانجليزي / الجولة 16 =====
+#EXTINF:9248 type="movie" media="true" group-title="الدوري الانجليزي / الجولة 16" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/chelsea-vs-aston-villa-premier-league-2026-2027.png",تشيلسي × استون فيلا
+https://s3.g.megas4.com/jmmeqqk52xn3nr7wjgwdas4iwiuexqxmcitg3/match/%D8%AA%D8%B4%D9%8A%D9%84%D8%B3%D9%8A_%D9%88_%D8%A7%D8%B3%D8%AA%D9%88%D9%86_%D9%81%D9%8A%D9%84%D8%A7_2026/%D8%AA%D8%B4%D9%8A%D9%84%D8%B3%D9%8A_%D9%88_%D8%A7%D8%B3%D8%AA%D9%88%D9%86_%D9%81%D9%8A%D9%84%D8%A7_2026_720p_Original.mp4
+
+# ===== الدوري السعودي / الجولة 9 =====
+#EXTINF:6616 type="movie" media="true" group-title="الدوري السعودي / الجولة 9" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/al-ittihad-vs-al-shabab-saudi-pro-league-2026-2027.png",الاتحاد × الشباب
+https://vod-cdn.prod.servers8.com/outputs/01a29b1a-fa74-75bf-8502-757085fc24bf/01a29b1a-fa85-72f6-8a2f-b9692c97bc1c/cmaf/master/__1080p_h264_sdr_50fps/video.m3u8

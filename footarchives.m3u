@@ -1,5 +1,6 @@
 #EXTM3U
 
+
 # ===== الدوري الانجليزي / الجولة 16 =====
 
 #EXTINF:7819 type="movie" media="true" group-title="الدوري الانجليزي / الجولة 16" tvg-logo="https://raw.githubusercontent.com/cherrat1/iptv/main/images/brighton-vs-ipswich-town-premier-league-2026-2027.png",برايتون × إيبسويتش تاون
@@ -62,3 +63,10 @@ https://s3.g.megas4.com/jmmeqqk52xn3nr7wjgwdas4iwiuexqxmcitg3/match/%D8%A7%D9%86
 # ===== كأس السوبر السعودي 2026 =====
 #EXTINF:-1 type="movie" media="true" group-title="كأس السوبر السعودي 2026",النصر x الأهلي - السوبر 2026
 https://s3.g.megas4.com/jmmeqqk52xn3nr7wjgwdas4iwiuexqxmcitg3/match/%D8%A7%D9%84%D9%86%D8%B5%D8%B1_%D9%88_%D8%A7%D9%84%D8%A7%D9%87%D9%84%D9%8A_%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1_2026/%D8%A7%D9%84%D9%86%D8%B5%D8%B1_%D9%88_%D8%A7%D9%84%D8%A7%D9%87%D9%84%D9%8A_%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1_2026_1080p_Original.mp4
+# ===== الدوري الانجليزي / الجولة 17 =====
+
+#EXTINF:5765 type="movie" media="true" group-title="الدوري الانجليزي / الجولة 17",نيوكاسل × مانشستر سيتي - الشوط الأول
+https://footarchives.website/LiveApp/streams/9ZtbF8uaFBC0NS4V121627287353410-2026-12-26_20-32-06.095.mp4
+
+#EXTINF:3236 type="movie" media="true" group-title="الدوري الانجليزي / الجولة 17",نيوكاسل × مانشستر سيتي - الشوط الثاني
+https://footarchives.website/LiveApp/streams/9ZtbF8uaFBC0NS4V121627287353410-2026-12-26_22-08-40.268.mp4

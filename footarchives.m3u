@@ -1,5 +1,9 @@
 #EXTM3U
 
+#EXTINF:-1 group-title="قناة متعددة",قناة متعددة
+https://footarchives.website/LiveApp/streams/multiview.m3u8
+
+
 
 # ===== الدوري الانجليزي / الجولة 17 =====
 
